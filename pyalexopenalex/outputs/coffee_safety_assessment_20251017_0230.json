@@ -1,0 +1,101 @@
+{
+  "query_analysis": {
+    "original_query": "Is coffee safe during cancer treatment?",
+    "query_type": "safety",
+    "food_item": "coffee",
+    "treatment_context": "general",
+    "specific_concern": "safety",
+    "intent": "safety_assessment"
+  },
+  "evidence_search": {
+    "studies_found": 0,
+    "safety_focused_studies": 0,
+    "evidence_insights": []
+  },
+  "safety_assessment": {
+    "item_assessed": "coffee",
+    "treatment_context": "general",
+    "overall_safety": "Generally Safe with Cautions",
+    "evidence_basis": "0 studies analyzed + clinical database",
+    "detailed_analysis": {
+      "benefits": [
+        "Rich in antioxidants (chlorogenic acid, caffeic acid)",
+        "May reduce fatigue during treatment",
+        "Potential liver protective effects",
+        "May enhance some chemotherapy effectiveness"
+      ],
+      "cautions": [
+        "Can interfere with sleep during recovery",
+        "May increase anxiety in some patients",
+        "Can cause dehydration if consumed in excess",
+        "May interact with certain medications"
+      ],
+      "treatment_interactions": {
+        "chemotherapy": "Generally safe, may enhance some drugs",
+        "radiation": "Safe, but limit if experiencing mouth sores",
+        "immunotherapy": "Safe, antioxidants may be beneficial",
+        "targeted_therapy": "Check for specific drug interactions"
+      },
+      "contraindications": [
+        "Severe anxiety or panic disorders",
+        "Active stomach ulcers or severe GERD",
+        "Insomnia or severe sleep disorders",
+        "Heart arrhythmias or uncontrolled hypertension"
+      ]
+    },
+    "recommendations": {
+      "safe_amount": "1-3 cups per day (moderate consumption)",
+      "timing": "Morning/early afternoon to avoid sleep disruption",
+      "preparation": "Avoid adding excessive sugar or cream",
+      "quality": "Organic preferred to reduce pesticide exposure"
+    },
+    "clinical_guidance": {}
+  },
+  "final_report": {
+    "query_analysis": {
+      "original_query": "Is coffee safe during cancer treatment?",
+      "query_type": "safety",
+      "food_item": "coffee",
+      "treatment_context": "general",
+      "specific_concern": "safety",
+      "intent": "safety_assessment"
+    },
+    "safety_verdict": "Generally Safe with Cautions",
+    "evidence_summary": {
+      "studies_reviewed": 0,
+      "high_relevance_studies": 0,
+      "clinical_database": "Included"
+    },
+    "key_findings": {
+      "primary_benefits": [
+        "Rich in antioxidants (chlorogenic acid, caffeic acid)",
+        "May reduce fatigue during treatment",
+        "Potential liver protective effects"
+      ],
+      "main_cautions": [
+        "Can interfere with sleep during recovery",
+        "May increase anxiety in some patients",
+        "Can cause dehydration if consumed in excess"
+      ],
+      "treatment_compatibility": "",
+      "contraindications": [
+        "Severe anxiety or panic disorders",
+        "Active stomach ulcers or severe GERD",
+        "Insomnia or severe sleep disorders",
+        "Heart arrhythmias or uncontrolled hypertension"
+      ]
+    },
+    "practical_guidance": {
+      "safe_consumption": "1-3 cups per day (moderate consumption)",
+      "optimal_timing": "Morning/early afternoon to avoid sleep disruption",
+      "preparation_tips": "Avoid adding excessive sugar or cream",
+      "quality_considerations": "Organic preferred to reduce pesticide exposure"
+    },
+    "monitoring_advice": [
+      "Track individual tolerance and side effects",
+      "Maintain open communication with healthcare team",
+      "Monitor overall treatment response",
+      "Stay hydrated and maintain balanced nutrition"
+    ]
+  }
+}

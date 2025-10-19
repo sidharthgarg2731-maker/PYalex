@@ -1,0 +1,267 @@
+{
+  "query_analysis": {
+    "original": "What foods support colon cancer recovery?",
+    "cancer_type": "colon cancer",
+    "goal": "recovery",
+    "intent": "food_recommendations"
+  },
+  "literature_search": {
+    "studies_found": 10,
+    "key_insights": [
+      {
+        "title": "Global cancer statistics 2018: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancer...",
+        "year": 2018,
+        "citations": 78579,
+        "relevance": "High"
+      },
+      {
+        "title": "Cancer statistics, 2019",
+        "year": 2019,
+        "citations": 19166,
+        "relevance": "High"
+      },
+      {
+        "title": "Global Cancer Statistics, 2002",
+        "year": 2005,
+        "citations": 18366,
+        "relevance": "High"
+      },
+      {
+        "title": "Cancer statistics, 2018",
+        "year": 2018,
+        "citations": 15949,
+        "relevance": "High"
+      },
+      {
+        "title": "Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancer...",
+        "year": 2024,
+        "citations": 14710,
+        "relevance": "High"
+      },
+      {
+        "title": "Global cancer statistics 2018: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancer...",
+        "year": 2018,
+        "citations": 78579,
+        "relevance": "High"
+      },
+      {
+        "title": "Global cancer statistics",
+        "year": 2011,
+        "citations": 55765,
+        "relevance": "High"
+      },
+      {
+        "title": "Global cancer statistics, 2012",
+        "year": 2015,
+        "citations": 26262,
+        "relevance": "High"
+      },
+      {
+        "title": "Global Cancer Statistics, 2002",
+        "year": 2005,
+        "citations": 18366,
+        "relevance": "High"
+      },
+      {
+        "title": "Sarcopenia: revised European consensus on definition and diagnosis",
+        "year": 2018,
+        "citations": 11296,
+        "relevance": "High"
+      }
+    ]
+  },
+  "recommendations": {
+    "recommendations": {
+      "fiber-rich foods": {
+        "foods": [
+          "oats",
+          "beans",
+          "lentils",
+          "broccoli",
+          "brown rice"
+        ],
+        "mechanism": "Supports gut microbiome restoration and digestive healing",
+        "evidence_level": "Strong (15+ studies)",
+        "daily_target": "25-30g fiber daily"
+      },
+      "omega-3 sources": {
+        "foods": [
+          "salmon",
+          "sardines",
+          "walnuts",
+          "flaxseeds"
+        ],
+        "mechanism": "Reduces inflammation and supports tissue repair",
+        "evidence_level": "Moderate (8+ studies)",
+        "daily_target": "2-3 servings per week"
+      },
+      "probiotics": {
+        "foods": [
+          "yogurt",
+          "kefir",
+          "sauerkraut",
+          "kimchi"
+        ],
+        "mechanism": "Restores healthy gut bacteria after treatment",
+        "evidence_level": "Strong (12+ studies)",
+        "daily_target": "1-2 servings daily"
+      },
+      "antioxidant-rich foods": {
+        "foods": [
+          "blueberries",
+          "spinach",
+          "turmeric",
+          "green tea"
+        ],
+        "mechanism": "Protects cells and reduces oxidative stress",
+        "evidence_level": "Moderate (10+ studies)",
+        "daily_target": "5-7 servings fruits/vegetables"
+      },
+      "folate sources": {
+        "foods": [
+          "spinach",
+          "asparagus",
+          "lentils",
+          "avocado"
+        ],
+        "mechanism": "Supports DNA repair and cell regeneration",
+        "evidence_level": "Strong (clinical evidence)",
+        "daily_target": "400-800 mcg daily"
+      }
+    },
+    "recovery_priorities": [
+      "Gut microbiome restoration",
+      "Digestive system healing",
+      "Inflammation reduction",
+      "Immune system support",
+      "Energy and strength restoration",
+      "Nutrient absorption optimization"
+    ],
+    "context": {
+      "openalex_studies": 10,
+      "evidence_basis": "Clinical research + OpenAlex validation",
+      "last_updated": "2025-10-17"
+    },
+    "openalex_insights": [
+      {
+        "title": "Global cancer statistics 2018: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancer...",
+        "year": 2018,
+        "citations": 78579,
+        "relevance": "High"
+      },
+      {
+        "title": "Cancer statistics, 2019",
+        "year": 2019,
+        "citations": 19166,
+        "relevance": "High"
+      },
+      {
+        "title": "Global Cancer Statistics, 2002",
+        "year": 2005,
+        "citations": 18366,
+        "relevance": "High"
+      }
+    ]
+  },
+  "personalized_plan": {
+    "plan_type": "colon cancer recovery diet plan",
+    "daily_structure": {
+      "breakfast": {
+        "focus": "Probiotics + Fiber",
+        "example": "Oatmeal with berries and yogurt",
+        "targets": [
+          "probiotics",
+          "fiber-rich foods"
+        ]
+      },
+      "lunch": {
+        "focus": "Antioxidants + Protein",
+        "example": "Salmon salad with spinach and avocado",
+        "targets": [
+          "omega-3 sources",
+          "antioxidant-rich foods"
+        ]
+      },
+      "dinner": {
+        "focus": "Fiber + Anti-inflammatory",
+        "example": "Lentil curry with turmeric and brown rice",
+        "targets": [
+          "fiber-rich foods",
+          "antioxidant-rich foods"
+        ]
+      },
+      "snacks": {
+        "focus": "Nutrient-dense",
+        "example": "Walnuts and green tea",
+        "targets": [
+          "omega-3 sources",
+          "antioxidant-rich foods"
+        ]
+      }
+    },
+    "weekly_goals": [
+      "Aim for 25-30g fiber daily",
+      "Include 2-3 servings per week",
+      "Consume 1-2 servings daily",
+      "Target 5-7 servings fruits/vegetables"
+    ],
+    "sample_meals": [
+      {
+        "name": "Recovery Breakfast Bowl",
+        "ingredients": [
+          "oats",
+          "blueberries",
+          "walnuts",
+          "yogurt",
+          "ground flaxseed"
+        ],
+        "benefits": "High fiber + probiotics + omega-3 + antioxidants",
+        "prep_time": "5 minutes"
+      },
+      {
+        "name": "Healing Power Lunch",
+        "ingredients": [
+          "grilled salmon",
+          "spinach salad",
+          "avocado",
+          "olive oil dressing"
+        ],
+        "benefits": "Omega-3 + folate + healthy fats + antioxidants",
+        "prep_time": "15 minutes"
+      },
+      {
+        "name": "Gut-Friendly Dinner",
+        "ingredients": [
+          "lentil soup",
+          "turmeric",
+          "ginger",
+          "brown rice",
+          "steamed broccoli"
+        ],
+        "benefits": "High fiber + anti-inflammatory + prebiotics",
+        "prep_time": "25 minutes"
+      }
+    ],
+    "shopping_list": [
+      "blueberries",
+      "green tea",
+      "flaxseeds",
+      "sauerkraut",
+      "walnuts",
+      "lentils",
+      "sardines",
+      "salmon",
+      "yogurt",
+      "turmeric",
+      "spinach",
+      "beans",
+      "asparagus",
+      "avocado",
+      "kefir",
+      "oats",
+      "brown rice",
+      "broccoli",
+      "kimchi"
+    ]
+  }
+}

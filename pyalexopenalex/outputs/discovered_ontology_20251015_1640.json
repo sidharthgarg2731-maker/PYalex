@@ -1,0 +1,65 @@
+{
+  "foods": {
+    "turmeric": [
+      "active",
+      "curcumin"
+    ],
+    "salmon": [
+      "omega-3"
+    ],
+    "broccoli": [
+      "sulforaphane"
+    ],
+    "green tea": [
+      "catechins"
+    ],
+    "tomatoes": [
+      "lycopene"
+    ]
+  },
+  "nutrients": {
+    "active": [
+      "inflammation",
+      "apoptosis"
+    ],
+    "curcumin": [
+      "inflammation",
+      "apoptosis"
+    ],
+    "omega-3": [
+      "angiogenesis",
+      "anti-inflammatory"
+    ],
+    "sulforaphane": [
+      "apoptosis",
+      "oxidative stress",
+      "detoxification"
+    ],
+    "catechins": [
+      "antioxidant"
+    ],
+    "lycopene": [
+      "anti-cancer",
+      "oxidative stress",
+      "immune function"
+    ]
+  },
+  "mechanisms": [
+    "inflammation",
+    "angiogenesis",
+    "anti-inflammatory",
+    "oxidative stress",
+    "detoxification",
+    "anti-cancer",
+    "immune function",
+    "antioxidant",
+    "apoptosis"
+  ],
+  "summary": {
+    "total_foods": 5,
+    "total_nutrients": 6,
+    "total_mechanisms": 9,
+    "food_nutrient_pairs": 5,
+    "nutrient_mechanism_pairs": 6
+  }
+}

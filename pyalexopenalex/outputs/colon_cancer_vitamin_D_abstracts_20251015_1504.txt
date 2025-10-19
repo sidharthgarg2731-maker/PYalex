@@ -1,0 +1,486 @@
+Abstracts Collection
+Generated: 2025-10-15 15:04:10
+Total papers: 50
+================================================================================
+
+[1] Design of the Women’s Health Initiative Clinical Trial and Observational Study
+Year: 1998, Citations: 2518
+DOI: https://doi.org/10.1016/s0197-2456(97)00078-0
+Authors: 
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
+[2] Calcium plus Vitamin D Supplementation and the Risk of Colorectal Cancer
+Year: 2006, Citations: 983
+DOI: https://doi.org/10.1056/nejmoa055222
+Authors: Jean Wactawski‐Wende (https://orcid.org/0000-0003-3096-9595); Jane Morley Kotchen; Garnet L. Anderson (https://orcid.org/0000-0001-5087-7837); Annlouise R. Assaf; Robert L. Brunner; Mary Jo O’Sullivan...
+
+Abstract (1832 chars):
+Higher intake of calcium and vitamin D has been associated with a reduced risk of colorectal cancer in epidemiologic studies and polyp recurrence in polyp-prevention trials. However, randomized-trial evidence that calcium with vitamin D supplementation is beneficial in the primary prevention of colorectal cancer is lacking.We conducted a randomized, double-blind, placebo-controlled trial involving 36,282 postmenopausal women from 40 Women's Health Initiative centers: 18,176 women received 500 mg of elemental calcium as calcium carbonate with 200 IU of vitamin D3 [corrected] twice daily (1000 mg of elemental calcium and 400 IU of vitamin D3) and 18,106 received a matching placebo for an average of 7.0 years. The incidence of pathologically confirmed colorectal cancer was the designated secondary outcome. Baseline levels of serum 25-hydroxyvitamin D were assessed in a nested case-control study.The incidence of invasive colorectal cancer did not differ significantly between women assigned to calcium plus vitamin D supplementation and those assigned to placebo (168 and 154 cases; hazard ratio, 1.08; 95 percent confidence interval, 0.86 to 1.34; P=0.51), and the tumor characteristics were similar in the two groups. The frequency of colorectal-cancer screening and abdominal symptoms was similar in the two groups. There were no significant treatment interactions with baseline characteristics.Daily supplementation of calcium with vitamin D for seven years had no effect on the incidence of colorectal cancer among postmenopausal women. The long latency associated with the development of colorectal cancer, along with the seven-year duration of the trial, may have contributed to this null finding. Ongoing follow-up will assess the longer-term effect of this intervention. (ClinicalTrials.gov number, NCT00000611.).
+
+--------------------------------------------------------------------------------
+
+[3] Do Sunlight and Vitamin D Reduce the Likelihood of Colon Cancer?
+Year: 1980, Citations: 891
+DOI: https://doi.org/10.1093/ije/9.3.227
+Authors: Cedric F. Garland; Frank C. Garland
+
+Abstract (992 chars):
+Garland CF (Department of Epidemiology, The Johns Hopkins University, School of Hygiene and Public Health, 615N Wolfe Street, Baltimore, Maryland 21205, USA) and Garland FC. Do sunlight and vitamin D reduce the likelihood of colon cancer. International Journal of Epidemiology 1980, 9: 227–231. It is proposed that vitamin D is a protective factor against colon cancer. This hypothesis arose from inspection of the geographic distribution of colon cancer deaths in the U.S., which revealed that colon cancer mortality rates were highest in places where populations were exposed to the least amounts of natural light - major cities, and rural areas in high latitudes. The hypothesis is supported by a comparison of colon cancer mortality rates in areas that vary in mean daily solar radiation penetrating the atmosphere. A mechanism involving cholecalciferol (vitamin D3) is suggested. The possibility that an ecological fallacy or other indirect association explains the findings is explored.
+
+--------------------------------------------------------------------------------
+
+[4] DIETARY VITAMIN D AND CALCIUM AND RISK OF COLORECTAL CANCER: A 19-YEAR PROSPECTIVE STUDY IN MEN
+Year: 1985, Citations: 729
+DOI: https://doi.org/10.1016/s0140-6736(85)91082-7
+Authors: Cedric F. Garland; Elizabeth Barrett‐Connor (https://orcid.org/0000-0001-7960-6088); ArthurH. Rossof; R B Shekelle; MichaelH. Criqui; Oglesby Paul
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
+[5] Vitamin D insufficiency among free-living healthy young adults
+Year: 2002, Citations: 678
+DOI: https://doi.org/10.1016/s0002-9343(02)01091-4
+Authors: Vin Tangpricha (https://orcid.org/0000-0002-4021-5853); Elizabeth N. Pearce (https://orcid.org/0000-0003-3799-0354); Tai C. Chen (https://orcid.org/0000-0002-5704-5694); Michael F. Holick (https://orc...
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
+[6] The epidemiology of vitamin D and cancer incidence and mortality: A review (United States)
+Year: 2005, Citations: 615
+DOI: https://doi.org/10.1007/s10552-004-1661-4
+Authors: Edward L. Giovannucci
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
+[7] Chemoprevention of colon cancer by calcium, vitamin D and folate: molecular mechanisms
+Year: 2003, Citations: 589
+DOI: https://doi.org/10.1038/nrc1144
+Authors: Sergio A. Lamprecht; Martin Lipkin
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
+[8] Optimal Vitamin D Status for Colorectal Cancer Prevention
+Year: 2007, Citations: 547
+DOI: https://doi.org/10.1016/j.amepre.2006.11.004
+Authors: Edward D. Gorham; Cedric F. Garland; Frank C. Garland; William B. Grant (https://orcid.org/0000-0002-1439-3285); Sharif B. Mohr; Martin Lipkin; Harold L. Newmark; Edward L. Giovannucci; Melissa Y. Wei...
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
+[9] Meta‐analysis of observational studies of serum 25‐hydroxyvitamin D levels and colorectal, breast and prostate cancer and colorectal adenoma
+Year: 2010, Citations: 503
+DOI: https://doi.org/10.1002/ijc.25439
+Authors: Sara Gandini (https://orcid.org/0000-0002-1348-4548); Mathieu Boniol (https://orcid.org/0000-0003-1052-5604); Jari Haukka (https://orcid.org/0000-0003-1450-6208); Graham Byrnes (https://orcid.org/0000...
+
+Abstract (1695 chars):
+Epidemiological studies have suggested a reduced risk of several cancers associated with high vitamin D status. We performed a systematic review with meta-analyses of observational studies of serum 25-hydroxyvitamin D level and colorectal, breast and prostate cancer and colonic adenoma. The literature of December 2009 was searched without language restriction. The meta-regression analysis was done to compute dose-response effects. Because in case-control studies, serum 25-hydroxyvitamin D level is measured after the diagnosis of cancer, separate analyses for case-control and prospective studies were done. We identified 35 independent studies. The seven studies on colorectal adenomas were heterogeneous in terms of endpoint and control for major confounding factors, and we did not perform a meta-analysis of these data. The summary relative risk (SRR) and (95% confidence interval) for a 10 ng/ml increase in serum 25-hydroxyvitamin D was 0.85 (0.79; 0.91) for colorectal cancer (2,630 cases in 9 studies); 0.89 (0.81;0.98) for breast cancer (6,175 cases in 10 studies); and 0.99 (0.95;1.03) for prostate cancer (3,956 cases in 11 studies). For breast cancer, case-control studies (3,030 cases) had major limitations and obtained SRR of 0.83 (0.79; 0.87) whereas SRR of prospective studies (3,145 cases) was 0.97 (0.92; 1.03). For colorectal and breast cancer, differences between cases and controls in the season of blood draw or in overweight/obesity or physical inactivity could not explain the results. In conclusion, a consistent inverse relationship between serum 25-hydroxyvitamin D levels and colorectal cancer was found. No association was found for breast and prostate cancer.
+
+--------------------------------------------------------------------------------
+
+[10] Low Plasma Adiponectin Levels and Risk of Colorectal Cancer in Men: A Prospective Study
+Year: 2005, Citations: 497
+DOI: https://doi.org/10.1093/jnci/dji376
+Authors: Esther K. Wei (https://orcid.org/0000-0002-8143-1325); Edward L. Giovannucci; Charles S. Fuchs (https://orcid.org/0000-0003-1582-9842); Walter C. Willett (https://orcid.org/0000-0003-1458-7597); Chris...
+
+Abstract (2229 chars):
+Background: Adiponectin is an insulin-sensitizing hormone secreted by adipocytes. Levels of adiponectin are inversely associated with adiposity and insulin resistance. Because both adiposity and insulin resistance have been associated with risk of colorectal cancer, we hypothesized that adiponectin is associated with colorectal carcinogenesis. Methods: We evaluated the association between adiponectin and colorectal cancer among 18 225 men in the Health Professionals Follow-up Study who provided blood samples in 1994. Between blood collection and January 31, 2002, 179 incident colorectal cancer cases occurred. Each case patient was matched to two control subjects on year of birth and date of blood draw. Information on lifestyle factors and diet was collected using biennial questionnaires and food frequency questionnaires. Logistic regression models were used to estimate relative risks (RRs) and confidence intervals (CIs). All statistical tests were two-sided. Results: We observed a statistically significant inverse association between plasma adiponectin levels and risk of colorectal cancer (for the highest quintile [Q5] versus the lowest quintile [Q1], RR = 0.42, 95% CI = 0.23 to 0.78; Ptrend = .01). The association was only slightly attenuated after adjustment for body mass index (Q5 versus Q1, RR = 0.48, 95% CI = 0.25 to 0.90; Ptrend = .04) or for body mass index and other major risk factors for colorectal cancer (family history, physical activity, multivitamin use, smoking, alcohol, aspirin use, history of endoscopy, dietary calcium, folate, vitamin E, and vitamin D; Q5 versus Q1, multivariable RR = 0.50, 95% CI = 0.26 to 0.97; Ptrend = .08). Relative risks were not linear in any of the analyses; the second quintile had a lower relative risk than the lowest quintile, but further decreases in risk were not evident with increasing levels of adiponectin. Conclusions: In this prospective nested case–control study, men with low plasma adiponectin levels had a higher risk of colorectal cancer than men with higher levels. More prospective observational studies, particularly in women, and mechanistic studies are required to fully understand the relationship between adiponectin and carcinogenesis.
+
+--------------------------------------------------------------------------------
+
+[11] Alcohol, physical activity and other risk factors for colorectal cancer: A prospective study
+Year: 1987, Citations: 454
+DOI: https://doi.org/10.1038/bjc.1987.140
+Authors: AH Wu; Annlia Paganini‐Hill (https://orcid.org/0000-0003-4106-3334); R K Ross; BE Henderson
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
+[12] Plasma Vitamin D Metabolites and Risk of Colorectal Cancer in Women
+Year: 2004, Citations: 424
+DOI: https://doi.org/10.1158/1055-9965.1502.13.9
+Authors: Diane Feskanich (https://orcid.org/0000-0001-8180-8690); Jing Ma (https://orcid.org/0000-0003-1098-945X); Charles S. Fuchs (https://orcid.org/0000-0003-1582-9842); Gregory J. Kirkner (https://orcid.or...
+
+Abstract (1839 chars):
+Experimental evidence suggests that 1,25-dihydroxyvitamin D and its precursor, 25-hydroxyvitamin D [25(OH)D], may aid in the prevention of colorectal cancer. We therefore examined risk in relation to plasma concentrations of these vitamin D metabolites.In a nested case-control study among women in the Nurses' Health Study, we identified 193 colorectal cancer cases, ages 46 to 78 years, diagnosed up to 11 years after blood collection. Two controls were matched per case on year of birth and month of blood draw. Odds ratios (OR) for risk of colorectal cancer were calculated using conditional logistic regression adjusted for body mass index, physical activity, smoking, family history, use of hormone replacement therapy, aspirin use, and dietary intakes.We found a significant inverse linear association between plasma 25(OH)D and risk of colorectal cancer (P = 0.02). Among women in the highest quintile, the OR (95% confidence interval) was 0.53 (0.27-1.04). This inverse association remained strong when limited to women > or =60 years at blood collection (P = 0.006) but was not apparent among the younger women (P = 0.70). Benefit from higher 25(OH)D concentrations was observed for cancers at the distal colon and rectum (P = 0.02) but was not evident for those at the proximal colon (P = 0.81). In contrast to 25(OH)D, we did not observe an association between 1,25-dihydroxyvitamin D and colorectal cancer, although risk was elevated among the women in the highest quintile if they were also in the lower half of the 25(OH)D distribution (OR, 2.52; 95% confidence interval, 1.04-6.11).From these results and supporting evidence from previous studies, we conclude that higher plasma levels of 25(OH)D are associated with a lower risk of colorectal cancer in older women, particularly for cancers at the distal colon and rectum.
+
+--------------------------------------------------------------------------------
+
+[13] Association between pre-diagnostic circulating vitamin D concentration and risk of colorectal cancer in European populations:a nested case-control study
+Year: 2010, Citations: 405
+DOI: https://doi.org/10.1136/bmj.b5500
+Authors: Mazda Jenab (https://orcid.org/0000-0002-0573-1852); H. Bas Bueno-de-Mesquita; Pietro Ferrari (https://orcid.org/0000-0001-9358-7338); Fränzel J.B. van Duijnhoven (https://orcid.org/0000-0001-8367-235...
+
+Abstract (1631 chars):
+Transplantation tolerance is induced reliably in experimental animals following intrathymic inoculation with the relevant donor strain Ags; however, the immunological mechanisms responsible for the induction and maintenance of the tolerant state remain unknown. We investigated these mechanisms using TCR transgenic mice (TS1) that carry T cells specific for an immunodominant, MHC class II-restricted peptide (S1) of the influenza PR8 hemagglutinin (HA) molecule. We demonstrated that TS1 mice reject skin grafts that have transgene-encoded HA molecules (HA104) as their sole antigenic disparity and that intrathymic but not i.v. inoculation of TS1 mice with S1 peptide induces tolerance to HA-expressing skin grafts. Intrathymic peptide inoculation was associated with a dose-dependent reduction in T cells bearing high levels of TCR specific for HA. However, this reduction was both incomplete and transient, with a full recovery of S1-specific thymocytes by 4 wk. Peptide inoculation into the thymus also resulted in the generation of immunoregulatory T cells (CD4<sup>+</sup>CD25<sup>+</sup>) that migrated to the peripheral lymphoid organs. Adoptive transfer experiments using FACS sorted CD4<sup>+</sup>CD25<sup>−</sup> and CD4<sup>+</sup>CD25<sup>+</sup> T cells from tolerant mice revealed that the former but not the latter maintain the capacity to induce rejection of HA bearing skin allografts in syngeneic hosts. Our results suggest that both clonal frequency reduction in the thymus and immunoregulatory T cells exported from the thymus are critical to transplantation tolerance induced by intrathymic Ag inoculation.
+
+--------------------------------------------------------------------------------
+
+[14] Association Between Vitamin D and Risk of Colorectal Cancer: A Systematic Review of Prospective Studies
+Year: 2011, Citations: 391
+DOI: https://doi.org/10.1200/jco.2011.35.7566
+Authors: Yanlei Ma (https://orcid.org/0000-0002-0632-5258); Peng Zhang (https://orcid.org/0000-0002-5980-8229); Feng Wang (https://orcid.org/0000-0001-7462-3700); Jianjun Yang (https://orcid.org/0000-0001-6785...
+
+Abstract (1275 chars):
+To conduct a systematic review of prospective studies assessing the association of vitamin D intake or blood levels of 25-hydroxyvitamin D [25(OH)D] with the risk of colorectal cancer using meta-analysis.Relevant studies were identified by a search of MEDLINE and EMBASE databases before October 2010 with no restrictions. We included prospective studies that reported relative risk (RR) estimates with 95% CIs for the association between vitamin D intake or blood 25(OH)D levels and the risk of colorectal, colon, or rectal cancer. Approximately 1,000,000 participants from several countries were included in this analysis.Nine studies on vitamin D intake and nine studies on blood 25(OH)D levels were included in the meta-analysis. The pooled RRs of colorectal cancer for the highest versus lowest categories of vitamin D intake and blood 25(OH)D levels were 0.88 (95% CI, 0.80 to 0.96) and 0.67 (95% CI, 0.54 to 0.80), respectively. There was no heterogeneity among studies of vitamin D intake (P = .19) or among studies of blood 25(OH)D levels (P = .96). A 10 ng/mL increment in blood 25(OH)D level conferred an RR of 0.74 (95% CI, 0.63 to 0.89).Vitamin D intake and blood 25(OH)D levels were inversely associated with the risk of colorectal cancer in this meta-analysis.
+
+--------------------------------------------------------------------------------
+
+[15] Vitamin D, Calcium Supplementation, and Colorectal Adenomas: Results of a Randomized Trial
+Year: 2003, Citations: 380
+DOI: https://doi.org/10.1093/jnci/djg110
+Authors: Maria V. Grau
+
+Abstract (1968 chars):
+Calcium and vitamin D both appear to have antineoplastic effects in the large bowel. Although these nutrients are inter-related metabolically in bone and in the normal intestine, their potential interactions in large-bowel carcinogenesis are not well understood.We assessed independent and joint effects of calcium supplementation and vitamin D status on adenoma recurrence in 803 subjects in a multi-center, placebo-controlled randomized clinical trial of calcium supplementation for the prevention of colorectal adenoma recurrence. Serum levels of 25-hydroxy [25-(OH)] vitamin D and 1,25-dihydroxy [1,25-(OH)2] vitamin D levels were determined, and the Taq I and Fok I polymorphisms in the vitamin D receptor (VDR) gene were analyzed by polymerase chain reaction. Risk ratios (RRs) for any adenoma recurrence were computed for calcium supplementation within groups defined by serum vitamin D levels and for serum vitamin D levels within treatment groups. Associations of VDR polymorphisms with recurrence risk were also evaluated. All statistical tests were two-sided.Among subjects with baseline 25-(OH) vitamin D levels at or below the median (29.1 ng/mL), calcium supplementation was not associated with adenoma recurrence, whereas among those with levels above the median, calcium supplementation was associated with a reduced risk (RR = 0.71, 95 % confidence interval [CI] = 0.57 to 0.89, P for interaction =.012). Conversely, serum 25-(OH) vitamin D levels were associated with a reduced risk only among subjects receiving calcium supplements (RR per 12 ng/mL increase of vitamin D = 0.88, 95% CI = 0.77 to 0.99, P for interaction =.006). VDR polymorphisms were not related to adenoma recurrence and did not modify the associations with vitamin D or calcium.Calcium supplementation and vitamin D status appear to act largely together, not separately, to reduce the risk of colorectal adenoma recurrence. VDR genotype does not appear to be associated with risk.
+
+--------------------------------------------------------------------------------
+
+[16] Diet and cancer prevention: Contributions from the European Prospective Investigation into Cancer and Nutrition (EPIC) study
+Year: 2010, Citations: 368
+DOI: https://doi.org/10.1016/j.ejca.2010.07.025
+Authors: Carlos A. González (https://orcid.org/0000-0003-2822-9715); Elio Ríboli (https://orcid.org/0000-0001-6795-6080)
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
+[17] Vitamin D and prevention of colorectal cancer
+Year: 2005, Citations: 347
+DOI: https://doi.org/10.1016/j.jsbmb.2005.06.018
+Authors: Edward D. Gorham; Cedric F. Garland; Frank C. Garland; William B. Grant (https://orcid.org/0000-0002-1439-3285); Sharif B. Mohr; Martin Lipkin; Harold L. Newmark; Edward L. Giovannucci; Melissa Y. Wei...
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
+[18] The relevance of vitamin D receptor (VDR) gene polymorphisms for cancer: a review of the literature.
+Year: 2009, Citations: 334
+DOI: None
+Authors: Kim Köstner; Nicole Denzer; F. Max Müller (https://orcid.org/0000-0002-7656-721X); Rolf Michael Klein; Wolfgang Tilgen; Jörg Reichrath (https://orcid.org/0000-0002-9254-6953)
+
+Abstract (2779 chars):
+In recent years, the relevance of vitamin D receptor (VDR) gene restriction fragment length polymorphisms for various types of cancer has been investigated by a great number of studies. It has been hypothesized that VDR polymorphisms may influence both the risk of cancer occurrence and prognosis. However, studies investigating the associations between specific VDR polymorphisms and cancer often show controversial results. We have now performed a systematic review of the literature to analyse the relevance of VDR polymorphisms for individual malignancies, including cancer of the skin, prostate, breast, colon, ovary, kidney and bladder.An analysis of studies evaluating the association between vitamin D receptor gene polymorphisms Fok1, Bsm1, Taq1, Apa1, and Cdx2, poly (A) and Bgl1 as well as some haplotype combinations and cancer risk has been performed. Data were extracted from PubMed using the key words VDR polymorphism in combination with breast cancer, prostate cancer, skin cancer, colorectal cancer, ovarian cancer, renal cell carcinoma or bladder cancer.This analysis was performed with the intent of giving an up-to-date overview of all data concerning the relevance of VDR polymorphisms for cancer. Obviously, at present it is still not possible to make any definitive statements about the importance of the VDR genotype for cancer occurrence. It seems probable that interactions with other factors such as calcium and vitamin D intake, 25(OH)D plasma levels and UV radiation exposure play a decisive role in cancer occurrence and should not be underestimated. Other risk factors such as obesity, smoking status, parity status, energy intake and others are also frequently mentioned as being more or less important for carcinogenesis depending on the VDR genotype. Moreover, it is often noticed that the same VDR polymorphism has a different effect depending on the type of cancer, or may be only decisive for more or less aggressive staging of the tumour.Significant associations with VDR polymorphisms have been reported in cancer of the breast (Fok1, Bsm1, Taq1, Apa1, poly (A)), prostate (Fok1, Bsm1, Taq1, poly (A)), skin (Fok1, Bsm1, A-1210), colorectum (Fok1, Bsm1), ovary (Fok1, Apa1) and bladder (Fok1), and in renal cell carcinoma (Taq1, Apa1). However, conflicting data have been reported for most malignancies. After careful evaluation of the actual literature, it can be summarized that data indicating an association of VDR polymorphisms and cancer risk are strongest for breast cancer (Bsm1, Fok1), prostate cancer (Fok1) and malignant melanoma (MM) (Fok1). Data indicating an association of VDR polymorphisms and cancer prognosis are strongest for prostate cancer (Fok1), breast cancer (Bsm1, Taq1), MM (Bsm1) and renal cell carcinoma (Taq1).
+
+--------------------------------------------------------------------------------
+
+[19] A Trial of Calcium and Vitamin D for the Prevention of Colorectal Adenomas
+Year: 2015, Citations: 306
+DOI: https://doi.org/10.1056/nejmoa1500409
+Authors: John A. Baron (https://orcid.org/0000-0003-3461-1056); Elizabeth L. Barry (https://orcid.org/0000-0001-9637-3036); Leila A. Mott (https://orcid.org/0000-0001-8972-7692); Judy R. Rees (https://orcid.or...
+
+Abstract (389 chars):
+Epidemiologic and preclinical data suggest that higher intake and serum levels of vitamin D and higher intake of calcium reduce the risk of colorectal neoplasia. To further study the chemopreventive potential of these nutrients, we conducted a randomized, double-blind, placebo-controlled trial of supplementation with vitamin D, calcium, or both for the prevention of colorectal adenomas.
+
+--------------------------------------------------------------------------------
+
+[20] Vitamin D<sub>3</sub>from sunlight may improve the prognosis of breast-, colon- and prostate cancer (Norway)
+Year: 2004, Citations: 298
+DOI: https://doi.org/10.1023/b:caco.0000019494.34403.09
+Authors: Trude Eid Robsahm (https://orcid.org/0000-0002-1652-7734); Steinar Tretli (https://orcid.org/0000-0002-2116-0041); Arne Dahlback; Johan Moan
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
+[21] The transcription factor SNAIL represses vitamin D receptor expression and responsiveness in human colon cancer
+Year: 2004, Citations: 285
+DOI: https://doi.org/10.1038/nm1095
+Authors: Héctor G. Pálmer (https://orcid.org/0000-0002-9823-5638); María Jesús Larriba (https://orcid.org/0000-0001-9035-7414); José Miguel García; Paloma Ordóñez‐Morán (https://orcid.org/0000-0001-7688-1252);...
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
+[22] Relation of Calcium, Vitamin D, and Dairy Food Intake to Incidence of Colon Cancer among Older Women
+Year: 1993, Citations: 282
+DOI: https://doi.org/10.1093/oxfordjournals.aje.a116640
+Authors: Roberd M. Bostick (https://orcid.org/0000-0001-8626-4186); John D. Potter (https://orcid.org/0000-0001-5439-1500); Thomas A. Sellers; David R. McKenzie (https://orcid.org/0000-0002-2476-1301); Lawrenc...
+
+Abstract (1219 chars):
+To investigate whether a high intake of calcium, vitamin D, or dairy products may protect against colon cancer, the authors analyzed data from a prospective cohort study of 35,216 Iowa women aged 55–69 years without a history of cancer who completed a dietary questionnaire in 1986. Through 1990, 212 incident cases of colon cancer were documented. Adjusted for age, intakes of calcium and vitamin D were significantly inversely associated with the risk of colon cancer. The relative risks for the highest quintile of intake as compared with the lowest were 0.52 (95% confidence interval (CI) 0.33–0.82) for calcium and 0.54 (95% CI 0.35–0.84) for vitamin D. After multivariate adjustment, the trends were no longer statistically significant and the relative risks for the highest versus the lowest quintiles of calcium and vitamin D intakes were attenuated: 0.68 (95% CI 0.41–1.11) for calcium and 0.73 (95% CI 0.45–1.18) for vitamin D. Although the multivariate-adjusted findings did not reach statistical significance at p ≤ 0.05, when considered in the context of the whole body of literature on this subject, they are consistent with a possible role for calcium or vitamin D in modestly reducing colon cancer risk.
+
+--------------------------------------------------------------------------------
+
+[23] 25-hydroxyvitamin D-1α-hydroxylase in normal and malignant colon tissue
+Year: 2001, Citations: 269
+DOI: https://doi.org/10.1016/s0140-6736(00)04831-5
+Authors: Vin Tangpricha (https://orcid.org/0000-0002-4021-5853); John N. Flanagan (https://orcid.org/0000-0001-6957-756X); Lyman W. Whitlatch; C. C. Tseng; Tai C. Chen (https://orcid.org/0000-0002-5704-5694); ...
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
+[24] Circulating Vitamin D and Colorectal Cancer Risk: An International Pooling Project of 17 Cohorts
+Year: 2018, Citations: 268
+DOI: https://doi.org/10.1093/jnci/djy087
+Authors: Marjorie L. McCullough (https://orcid.org/0000-0003-3025-6341); Emilie S. Zoltick (https://orcid.org/0000-0002-7965-9769); Stephanie J. Weinstein (https://orcid.org/0000-0002-3834-1535); Veronika Fedi...
+
+Abstract (316 chars):
+Experimental and epidemiological studies suggest a protective role for vitamin D in colorectal carcinogenesis, but evidence is inconclusive. Circulating 25-hydroxyvitamin D (25(OH)D) concentrations that minimize risk are unknown. Current Institute of Medicine (IOM) vitamin D guidance is based solely on bone health.
+
+--------------------------------------------------------------------------------
+
+[25] Calcium and vitamin D supplements and health outcomes: a reanalysis of the Women’s Health Initiative (WHI) limited-access data set
+Year: 2011, Citations: 266
+DOI: https://doi.org/10.3945/ajcn.111.015032
+Authors: Mark J Bolland (https://orcid.org/0000-0003-0465-2674); Andrew Grey (https://orcid.org/0000-0002-7803-0096); Greg Gamble (https://orcid.org/0000-0003-0412-3203); Ian R. Reid (https://orcid.org/0000-00...
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
+[26] Review and meta-analysis on vitamin D receptor polymorphisms and cancer risk
+Year: 2009, Citations: 265
+DOI: https://doi.org/10.1093/carcin/bgp103
+Authors: Sara Raimondi (https://orcid.org/0000-0003-4673-9049); Harriet Johansson (https://orcid.org/0000-0002-4131-2030); Patrick Maisonneuve (https://orcid.org/0000-0002-5309-4704); Sara Gandini (https://orc...
+
+Abstract (1642 chars):
+It was suggested that vitamin D levels influence cancer development. The vitamin D receptor (VDR) is a crucial mediator for the cellular effects of vitamin D. Results from previous studies on the association of VDR polymorphisms with different cancer types are somewhat contradictory, and the role of VDR in the etiology of cancer is still equivocal. We therefore performed a meta-analysis on the association between the two most studied VDR polymorphisms ( FokI and BsmI ) and any cancer site. Up to January 2009, we identified 67 independent studies. We used random-effects models to provide summary odds ratio (SOR) for VDR polymorphisms and cancer. We tested homogeneity of effects across studies and publication bias and explored between-study heterogeneity. When comparing FokI ff with FF carriers, we found a significant increase in skin cancer [SOR; 95% confidence intervals (CIs): 1.30; 1.04–1.61] and breast cancer (SOR; 95%CI: 1.14; 1.03–1.27) risk. For the same genotype comparison, we found a significantly higher risk of cancer when we pooled estimates from cancer sites possibly associated with vitamin D levels (prostate, breast, skin, ovary, non-Hodgkin lymphoma and colorectal). A significant reduction in prostate cancer risk was observed for carriers of BsmI Bb compared with bb genotype (SOR; 95%CI: 0.83; 0.69–0.99). In Caucasian populations, both Bb and BB carriers had a significant reduced risk of cancer at any site. In conclusion, this meta-analysis showed that VDR FokI and BsmI polymorphisms might modulate the risk of cancer of breast, skin and prostate and possibly affect cancer risk at any site in Caucasians.
+
+--------------------------------------------------------------------------------
+
+[27] Calcium, Vitamin D, and the Occurrence of Colorectal Cancer Among Women
+Year: 1996, Citations: 265
+DOI: https://doi.org/10.1093/jnci/88.19.1375
+Authors: Marı́a Elena Martı́nez (https://orcid.org/0000-0002-6728-1834); E. Giovannucci; Graham A. Colditz (https://orcid.org/0000-0002-7307-0291); Meir J. Stampfer; David J. Hunter (https://orcid.org/0000-000...
+
+Abstract (2887 chars):
+Despite evidence from animal studies for a protective effect of higher calcium and possibly vitamin D intake against colorectal cancer, epidemiologic studies have been inconclusive.We investigated the associations between the intake of calcium and vitamin D and the occurrence of colorectal cancer.In a prospective study, 89 448 female registered nurses who were free of cancer responded to a mailed, semiquantitative food-frequency questionnaire in 1980; dietary information was updated in 1984 and 1986. Through 1992, 501 incident cases of colorectal cancer (396 colon and 105 rectal cancers) were documented. As measures of exposure, we used nutrient intake in 1980 and also two measures of long-term intake on the basis of the three questionnaires: the average of intakes from the three questionnaires and consistent intakes, which were defined as high if women were in the upper tertile on all questionnaires and low if they were in the lower tertile on all questionnaires. To further characterize long-term intake, we conducted analyses excluding women who reported a change in their consumption of milk (primary source of calcium and vitamin D) in the 10 years prior to 1980. Relative risks (RRs) and 95% confidence intervals (CIs) were calculated using the lowest quintile of intake as a reference. The Mantel extension test was used to evaluate linear trends across the categories of nutrient intake. In multivariate analyses, the trends were tested with use of the medians of the intake as a continuous variable in the logistic model. The P values for the trends were two-sided.On the basis of the data from the 1980 questionnaire alone, the multivariate RR for colorectal cancer for women in the upper versus the lower quintile were 0.80 (95% CI = 0.60-1.07) for dietary calcium, 0.84 (95% CI = 0.63-1.13) for dietary vitamin D (from foods only), and 0.88 (95% CI = 0.66-1.16) for total vitamin D (from foods and supplements). After the exclusion of women who reported a change in their milk intake, the RRs for colorectal cancer for the highest versus the lowest categories of average intake were 0.74 (95% CI = 0.36-1.50) for dietary calcium, 0.72 (95% CI = 0.34-1.54) for dietary vitamin D, and 0.42 (95% CI = 0.19-0.91) for total vitamin D. The corresponding RRs for the consistency analyses were 0.70 (95% CI = 0.35-1.39) for dietary calcium, 0.59 (95% CI = 0.30- 1.16) for dietary vitamin D, and 0.33 (95% CI = 0.16-0.70) for total vitamin D.These findings do not support a substantial inverse association between calcium intake and risk of colorectal cancer, but an inverse association between intake of total vitamin D and risk of colorectal cancer was suggested.Available evidence does not warrant an increase in calcium intake to prevent colon cancer, but longer-term studies of both calcium and especially vitamin D in relation to colorectal cancer risk are needed.
+
+--------------------------------------------------------------------------------
+
+[28] Calcium, vitamin D, dairy products, and risk of colorectal cancer in the Cancer Prevention Study II Nutrition Cohort (United States).
+Year: 2003, Citations: 264
+DOI: https://doi.org/10.1023/a:1022591007673
+Authors: Marjorie L. McCullough (https://orcid.org/0000-0003-3025-6341); Andrea Robertson; Carmen Rodríguez (https://orcid.org/0000-0002-1897-4407); Eric J. Jacobs (https://orcid.org/0000-0002-8458-7659); Ann ...
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
+[29] Colorectal Cancer Risk and Dietary Intake of Calcium, Vitamin D, and Dairy Products: A Meta-Analysis of 26,335 Cases From 60 Observational Studies
+Year: 2009, Citations: 258
+DOI: https://doi.org/10.1080/01635580802395733
+Authors: Michael Huncharek; Joshua Muscat (https://orcid.org/0000-0003-0867-423X); Bruce Kupelnick
+
+Abstract (1334 chars):
+In vivo and in vitro studies suggest that dairy products, calcium, and dietary vitamin D inhibits the development of colorectal cancer (CRC). A meta-analysis was performed to evaluate this relationship in observational studies. Data from 60 epidemiological studies enrolling 26,335 CRC cases were pooled using a general variance-based meta-analytic method. Summary relative risk (RR) estimates and 95% confidence intervals (CIs) were calculated for the highest vs. the lowest intake categories. Sensitivity analyses tested the robustness of these summary effect measures and the statistical heterogeneity. The summary RR for high milk and dairy product intake, respectively, on colon cancer risk was 0.78 (95% CI = 0.67–0.92) and 0.84 (95% CI = 0.75–0.95). Milk intake was unrelated to rectal cancer risk. High calcium intake had a greater protective effect against tumors of the distal colon and rectal cancer vs. proximal colon. The risk reduction associated with calcium was similar for dietary and supplemental sources. Vitamin D was associated with a nonsignificant 6% reduction in CRC risk. Higher consumption of milk/dairy products reduces the risk of colon cancer, and high calcium intake reduces the risk of CRC. Low vitamin D intake in the study populations may limit the ability to detect a protective effect if one exists.
+
+--------------------------------------------------------------------------------
+
+[30] Vitamin B<sub>6</sub>and Risk of Colorectal Cancer
+Year: 2010, Citations: 246
+DOI: https://doi.org/10.1001/jama.2010.263
+Authors: Susanna C. Larsson (https://orcid.org/0000-0003-0118-0341); Nicola Orsini (https://orcid.org/0000-0002-2210-5634); Alicja Wolk (https://orcid.org/0000-0001-7387-6845)
+
+Abstract (1759 chars):
+Mounting evidence indicates that vitamin B(6), a coenzyme involved in nearly 100 enzymatic reactions, may reduce the risk of colorectal cancer.To conduct a systematic review with meta-analysis of prospective studies assessing the association of vitamin B(6) intake or blood levels of pyridoxal 5'-phosphate (PLP; the active form of vitamin B(6)) with risk of colorectal cancer.Relevant studies were identified by a search of MEDLINE and EMBASE databases to February 2010, with no restrictions. We also reviewed reference lists from retrieved articles.We included prospective studies that reported relative risk (RR) estimates with 95% confidence intervals (CIs) for the association between vitamin B(6) intake or blood PLP levels and the risk of colorectal, colon, or rectal cancer.Two authors independently extracted data and assessed study quality. Study-specific RRs were pooled using a random-effects model.Nine studies on vitamin B(6) intake and 4 studies on blood PLP levels were included in the meta-analysis. The pooled RRs of colorectal cancer for the highest vs lowest category of vitamin B(6) intake and blood PLP levels were 0.90 (95% CI, 0.75-1.07) and 0.52 (95% CI, 0.38-0.71), respectively. There was heterogeneity among studies of vitamin B(6) intake (P = .01) but not among studies of blood PLP levels (P = .95). Omitting 1 study that contributed substantially to the heterogeneity among studies of vitamin B(6) intake yielded a pooled RR of 0.80 (95% CI, 0.69-0.92). The risk of colorectal cancer decreased by 49% for every 100-pmol/mL increase (approximately 2 SDs) in blood PLP levels (RR, 0.51; 95% CI, 0.38-0.69).Vitamin B(6) intake and blood PLP levels were inversely associated with the risk of colorectal cancer in this meta-analysis.
+
+--------------------------------------------------------------------------------
+
+[31] Expression of VDR and CYP24A1 mRNA in human tumors
+Year: 2005, Citations: 241
+DOI: https://doi.org/10.1007/s00280-005-0059-7
+Authors: Mark G. Anderson (https://orcid.org/0000-0002-3231-4296); Masaki Nakane (https://orcid.org/0000-0001-6829-9924); Xiaoan Ruan; Paul E. Kroeger; J. Ruth Wu-Wong
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
+[32] A Nested Case-Control Study of Plasma 25-Hydroxyvitamin D Concentrations and Risk of Colorectal Cancer
+Year: 2007, Citations: 233
+DOI: https://doi.org/10.1093/jnci/djm038
+Authors: Kai-nan Wu; Diane Feskanich (https://orcid.org/0000-0001-8180-8690); Charles S. Fuchs (https://orcid.org/0000-0003-1582-9842); W. C. Willett; Bruce W. Hollis (https://orcid.org/0000-0002-2588-5568); E...
+
+Abstract (1997 chars):
+Low vitamin D status has long been implicated in colorectal carcinogenesis. We investigated this relationship in a nested case–control study within the Health Professionals Follow-up Study (HPFS), a large ongoing study of male health professionals living in the United States. Between 1993 and 2002, 179 colorectal cancer patients were diagnosed and matched to 356 control subjects by age and by month and year of blood collection. Results were also pooled with previously published results from the Nurses’ Health Study (NHS) cohort, a large female cohort. Conditional logistic regression was used to analyze the association between plasma 25-hydroxyvitamin D [25(OH)D] and colorectal cancer, and pooled estimates were calculated using the method of DerSimonian and Laird. All statistical tests were two-sided. In the HPFS, we observed a non–statistically significant inverse association between higher plasma 25(OH)D concentration and risk of colorectal cancer and a statistically significant inverse association for colon cancer (highest versus lowest quintile: odds ratio [OR] = 0.46, 95% confidence interval [CI] = 0.24 to 0.89; Ptrend = .005). After pooling the results from the HPFS and NHS, higher plasma 25(OH)D concentrations were statistically significantly associated with decreased risks of both colorectal cancer (highest versus lowest quintile, OR = 0.66, 95% CI = 0.42 to 1.05; Ptrend = .01) and colon cancer (highest versus lowest quintile, OR = 0.54, 95% CI = 0.34 to 0.86; Ptrend = .002). Inverse associations with plasma 25(OH)D concentration did not differ by location of colon cancer (proximal versus distal), but the number of patients was small and none of the associations was statistically significant. Opposite relationships between plasma 25(OH)D levels and risk of rectal cancers were found among men (positive) and women (inverse). Our data provide additional support for the inverse association between vitamin D and colorectal and, in particular, colon cancer risk.
+
+--------------------------------------------------------------------------------
+
+[33] Calcium, Vitamin D, and Dairy Foods and the Occurrence of Colon Cancer in Men
+Year: 1996, Citations: 222
+DOI: https://doi.org/10.1093/oxfordjournals.aje.a008834
+Authors: J. Keamey; Edward L. Giovannucci; Eric B. Rimm (https://orcid.org/0000-0002-1402-7250); Alberto Ascherio (https://orcid.org/0000-0002-0585-3294); Meir J. Stampfer (https://orcid.org/0000-0001-8865-935...
+
+Abstract (1957 chars):
+To examine the associations between intakes of calcium, vitamin D, and dairy foods and the risk of colon cancer, the authors analyzed data from a prospective study of 47,935 US male health professionals, 40–75 years of age and free of cancer in 1986. Within this cohort, 203 new cases of colon cancer were documented between 1986 and 1992. After adjusting for age and total energy intake, the authors found that the intake of calcium from foods and supplements was inversely associated with colon cancer risk (relative risk (RR) = 0.58, 95% confidence interval (CI) 0.39–0.87 between high and low intakes of calcium). However, after adjusting for confounding variables, they found that the trend was no longer statistically significant (p = 0.22), and the relative risk for the highest quintile group of intake was attenuated: 0.75 (95% CI 0.48–1.15). Similar results were observed for total vitamin D intake; the age- and energy-adjusted relative risk was 0.54 (95% CI 0.34–0.85) for the highest versus lowest quintile group, and this was attenuated in the multivarlate model (RR = 0.66, 95% CI 0.42–1.05). The inverse association was weaker for dietary vitamin D (RR for highest vs. lowest quintile = 0.88, 95% CI 0.54–1.42) and strongest for vitamin D arising from vitamin supplements (RR = 0.48, 95% CI 0.22–1.02). Thus, it is possible that other components of multivitamin use rather than vitamin D accounted for the reduction in risk. Consumption of milk and fermented dairy products was not significantly associated with the risk of colon cancer individuals consuming two or more glasses of "whole" or skim milk per day had a relative risk of 1.09 (95% CI 0.69–1.72), compared with those who consumed "whole" or skim milk less than once a month. These prospective data do not support the hypothesis that calcium intake is strongly protective against colon cancer risk, although a modest association cannot be excluded. Am J Epidemiol 1996;143:907–17.
+
+--------------------------------------------------------------------------------
+
+[34] Selected micronutrient intake and the risk of colorectal cancer
+Year: 1994, Citations: 218
+DOI: https://doi.org/10.1038/bjc.1994.463
+Authors: Monica Ferraroni (https://orcid.org/0000-0002-4542-4996); Carlo La Vecchia (https://orcid.org/0000-0003-1441-897X); Barbara D’Avanzo (https://orcid.org/0000-0002-0361-7263); Eva Negri (https://orcid.o...
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
+[35] Inhibition of dietary fat-promoted colon carcinogenesis in rats by supplemental calcium or vitamin D<sub>3</sub>
+Year: 1988, Citations: 216
+DOI: https://doi.org/10.1093/carcin/9.1.187
+Authors: Barbara C. Pence; Fred Buddingh
+
+Abstract (786 chars):
+A 2 × 2 × 2 factorial experimental design was used to investigate the effects of supplemental calcium (Ca) (0.5% versus 1.0% of diet as Ca gluconate) and vitamin D 3 (D) (1000 IU/kg diet versus 2000 IU/kg diet) on 1,2-dimethylhydrazine-induced colon carcinogenesis in male F344 rats promoted with a 20% corn oil diet. Animals on the high-fat (HF) diet had an increased tumor incidence compared to the low-fat (LF) control diet (86% versus 53%, P < 0.05) and supplemental Ca or D reduced this to or below the LF incidence (HF + Ca: 53%, HF + D: 47%). However, supplemental Ca or D had no inhibitory effect with LF diets (LF + Ca: 67%, LF + D: 60%). The results of this study indicate a possible role for supplemental Ca or D in the prevention of colon cancer, effective only in HF diets.
+
+--------------------------------------------------------------------------------
+
+[36] Calcium, vitamin D, sunshine exposure, dairy products and colon cancer risk (United States).
+Year: 2000, Citations: 214
+DOI: https://doi.org/10.1023/a:1008914108739
+Authors: Ellen Kampman (https://orcid.org/0000-0002-8606-7075); Martha L. Slattery (https://orcid.org/0000-0002-1655-6543); Bette J. Caan (https://orcid.org/0000-0002-5803-310X); John D. Potter (https://orcid....
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
+[37] Cellular Mechanisms of Calcium and Vitamin D in the Inhibition of Colorectal Carcinogenesis
+Year: 2001, Citations: 213
+DOI: https://doi.org/10.1111/j.1749-6632.2001.tb02729.x
+Authors: Sergio A. Lamprecht; Martin Lipkin
+
+Abstract (428 chars):
+Abstract Convincing evidence is available showing that dietary calcium and vitamin D impede the development of colonic carcinogenesis. The major cellular modes of action of calcium and vitamin D which can contribute to the inhibition of colonic neoplasia are reviewed in this article. These consist of complex series of signaling events induced by the chemopreventive agents acting at various tiers of colonic cell organization.
+
+--------------------------------------------------------------------------------
+
+[38] A Western-style diet induces benign and malignant neoplasms in the colon of normal C57Bl/6 mice
+Year: 2001, Citations: 208
+DOI: https://doi.org/10.1093/carcin/22.11.1871
+Authors: H L Newmark; Kan Yang (https://orcid.org/0000-0003-1563-1406); Mack Lipkin (https://orcid.org/0000-0001-9970-0725); Levy Kopelovich; Y. Liu; Kang-Chen Fan (https://orcid.org/0009-0000-1931-0226); Hiro...
+
+Abstract (1057 chars):
+Decreased dietary intakes of calcium, vitamin D and folic acid have been suggested as risk factors for human colon cancer. We previously fed a Western-style diet (WD) containing reduced calcium, vitamin D and increased fat content to normal C57/Bl6 mice: hyperproliferation, hyperplasia and whole crypt dysplasias developed in the colon following WD administration. Utilizing the same diet, we now also decreased the levels of several nutrients that are required for biochemical reactions involving methyl group inadequacy, i.e. folic acid, methionine, choline and vitamin B12. Dietary levels of these nutrients were reduced to nutrient-density levels approximating those consumed by large segments of human Western populations. This further modification of the WD resulted in adenoma and carcinoma development in normal mouse colon (P < 0.04 compared with AIN-76A diet). The results indicate, for the first time, that a semi-purified rodent diet designed to mimic the human Western diet can induce colonic tumors in normal mice without carcinogen exposure.
+
+--------------------------------------------------------------------------------
+
+[39] Calcium, vitamin D, and colorectal cancer: a review of the epidemiologic evidence.
+Year: 1998, Citations: 207
+DOI: None
+Authors: Marı́a Elena Martı́nez (https://orcid.org/0000-0002-6728-1834); Walter C. Willett (https://orcid.org/0000-0003-1458-7597)
+
+Abstract (1094 chars):
+A protective effect of calcium on colorectal cancer, one of the most common malignancies in Western societies, has been supported primarily by results of in vitro animal studies. The present review summarizes the available epidemiological evidence for the association between calcium, vitamin D, and colorectal cancer. The overall results from over 20 published case-control and cohort studies suggest that calcium intake is not associated with a substantially lower risk of colorectal cancer. Findings from large prospective cohort studies, which should be least affected by methodological bias, have been notably consistent in finding weak and nonsignificant inverse associations. Whereas the relation between calcium and colon or colorectal cancer has been studied in numerous epidemiological studies, the role of vitamin D has only been addressed in a few of these investigations. The available results for vitamin D suggest that this micronutrient is inversely associated with risk but, given the scarcity of data, additional studies are needed to investigate this relation in more detail.
+
+--------------------------------------------------------------------------------
+
+[40] Meta‐analysis: longitudinal studies of serum vitamin D and colorectal cancer risk
+Year: 2009, Citations: 206
+DOI: https://doi.org/10.1111/j.1365-2036.2009.04022.x
+Authors: Lu Yin (https://orcid.org/0000-0001-9596-3325); Norma C. Grandi; Elke Raum; Ulrike Haug (https://orcid.org/0000-0002-1886-2923); Volker Arndt (https://orcid.org/0000-0001-9320-8684); Hermann Brenner (...
+
+Abstract (1295 chars):
+In 1980, Garland hypothesized that lower levels of vitamin D resulting from much weaker UV-B radiation at higher latitudes may account for the striking geographical pattern of cancer mortality. Further research has been conducted over the past 20 years.To perform a systematic review and meta-analysis of longitudinal studies on the association between serum 25 hydroxyvitamin D (25(OH)D) and the risk of colorectal cancer (CRC).Relevant studies published until September 2008 were identified by systematically searching Ovid Medline, EMBASE, and ISI Web of Knowledge databases and by cross-referencing. Due to the heterogeneity of studies in categorizing serum vitamin D levels, all results were recalculated for an increase of serum 25(OH)D by 20 ng/mL. Summary odds ratios (ORs) were calculated using meta-analysis methods.Overall, eight original articles reporting on the association between serum 25(OH) D and CRC risk were included. In meta-analyses, summary ORs (95% confidence intervals) for the incidence of CRC, colon cancer and rectal cancer associated with an increase of 25(OH)D by 20 ng/mL were 0.57 (0.43-0.76), 0.78 (0.54-1.13) and 0.41 (0.11-1.49). No indication for publication bias was found.Our results support suggestions that serum 25(OH)D is inversely related to CRC risk.
+
+--------------------------------------------------------------------------------
+
+[41] Meta-Analyses of Vitamin D Intake, 25-Hydroxyvitamin D Status, Vitamin D Receptor Polymorphisms, and Colorectal Cancer Risk
+Year: 2011, Citations: 206
+DOI: https://doi.org/10.1158/1055-9965.epi-10-1141
+Authors: Mathilde Touvier (https://orcid.org/0000-0002-8322-8857); Doris S.M. Chan; Rosa Lau (https://orcid.org/0000-0003-0625-2228); Dagfinn Aune (https://orcid.org/0000-0002-4533-1722); Rui Vieira; Darren C....
+
+Abstract (1701 chars):
+Our objective was to conduct a systematic review and meta-analysis of prospective studies on colorectal cancer (CRC) and vitamin D intake and 25-hydroxyvitamin D status, as part of the World Cancer Research Fund Continuous Update Project. We also aimed at conducting meta-analysis of all studies on CRC and vitamin D receptor (VDR) single-nucleotide polymorphisms.Relevant studies were identified in PubMed (up to June 2010). Inclusion criteria were original and peer-reviewed publications with a prospective design (for studies on vitamin D intake or status). Random effects of dose-response meta-analyses were performed on cancer incidence.We observed inverse associations of CRC risk with dietary vitamin D [summary relative risk (RR) per 100 IU/day = 0.95, 95% CI: 0.93-0.98; 10 studies; range of intake (midpoints) = 39-719 IU/day] and serum/plasma 25-hydroxyvitamin D (RR per 100 IU/L = 0.96, 0.94-0.97; 6 studies; range = 200-1,800 IU/L), but not with total vitamin D (5 studies). Supplemental (2 studies; range = 0-600 IU/day) and total (4 studies; range = 79-732 IU/day) vitamin D intake and 25-hydroxyvitamin D status (6 studies; range = 200-1,800 IU/L) were inversely associated with colon cancer risk. We did not observe statistically significant associations between FokI, PolyA, TaqI, Cdx2, and ApaI VDR polymorphisms and CRC risk. The BsmI polymorphism was associated with a lower CRC risk (RR = 0.57, 0.36-0.89 for BB versus bb, 8 studies).These meta-analyses support the evidence of an inverse association between vitamin D intake, 25-hydroxyvitamin D status, and the BsmI VDR polymorphism and CRC risk.Improving vitamin D status could be potentially beneficial against CRC incidence.
+
+--------------------------------------------------------------------------------
+
+[42] Western-style diet-induced colonic tumors and their modulation by calcium and vitamin D in C57Bl/6 mice: a preclinical model for human sporadic colon cancer
+Year: 2008, Citations: 204
+DOI: https://doi.org/10.1093/carcin/bgn229
+Authors: H L Newmark; Kai Yang (https://orcid.org/0000-0002-7686-6375); Naoto Kurihara; Kang-Chen Fan (https://orcid.org/0009-0000-1931-0226); Leonard H. Augenlicht (https://orcid.org/0000-0003-3027-5489); Mac...
+
+Abstract (1677 chars):
+We reported previously that a new Western-style diet (NWD) for 18 months, consisting of elevated lipids and decreased calcium, vitamin D and methyl-donor nutrients, induced colonic tumors in normal C57Bl/6 mice [Newmark,H.L. et al. (2001) A Western-style diet induces benign and malignant neoplasms in the colon of normal C57Bl/6 mice. Carcinogenesis, 22, 1871–1875], suggesting a new mouse model for human sporadic colon cancer. Here, we have extended this study during a longer feeding period of 2 years wherein tumor formation, tumor inhibition by addition of dietary calcium and vitamin D and their effects on gene expression were determined. We also similarly tested individual supplements of methyl donor (transfer) nutrients (folic acid, choline, methionine and dietary fiber), but these had no significant effect on colonic tumor incidence or multiplicity, whereas supplementation with combined calcium and vitamin D produced significant decrease in both colon tumor incidence and multiplicity, during 2 years of feeding. No visible colonic tumors were found at 6 months, very few at 12 months, more at 18 months and significantly at 24 months. In a related study of gene changes of the mouse colonic mucosa at 6 months of feeding taken from this study, long before any tumors were visibly detectable, indicated altered profiles of gene expression linked to later risk of dietary initiation of colon tumor formation. This type of early genetic altered profile, an indication of increased risk of later colonic tumor development, may become a useful tool for prediction of colon tumor risk while the colon grossly still appears histologically and physiologically normal.
+
+--------------------------------------------------------------------------------
+
+[43] Circulating Levels of Vitamin D and Colon and Rectal Cancer: The Physicians' Health Study and a Meta-analysis of Prospective Studies
+Year: 2011, Citations: 201
+DOI: https://doi.org/10.1158/1940-6207.capr-10-0289
+Authors: Jung Eun Lee (https://orcid.org/0000-0003-1141-878X); Haojie Li (https://orcid.org/0000-0001-6233-8603); Andrew T. Chan (https://orcid.org/0000-0001-7284-6767); Bruce W. Hollis (https://orcid.org/0000...
+
+Abstract (1319 chars):
+Abstract It remains unknown whether increased risk with low levels of vitamin D is present for colon and/or rectal cancer. To investigate the association between circulating vitamin D levels and colon and rectal cancer, we examined the associations between plasma levels of 25-hydroxyvitamin D [25(OH)D] and 1,25-dihydroxyvitamin D [1,25(OH)2D] and colon and rectal cancer in the Physicians' Health Study and then conducted a meta-analysis of eight prospective studies of circulating levels of 25(OH)D and colon and rectal cancers, including the Physicians' Health Study. Study-specific ORs and 95% CIs were pooled by using a random-effects model. A total of 1,822 colon and 868 rectal cancers were included in the meta-analysis. We observed a significant inverse association for colorectal cancer (OR = 0.66; 95% CI, 0.54–0.81), comparing top versus bottom quantiles of circulating 25(OH)D levels. The inverse association was stronger for rectal cancer (OR = 0.50 for top versus bottom quantiles; 95% CI, 0.28–0.88) than colon cancer (OR = 0.77; 95% CI, 0.56–1.07; P value for difference between colon and rectal cancer = 0.20). These data suggest an inverse association between circulating 25(OH)D levels and colorectal cancer, with a stronger association for rectal cancer. Cancer Prev Res; 4(5); 735–43. ©2011 AACR.
+
+--------------------------------------------------------------------------------
+
+[44] Dairy products and colorectal cancer. A review of possible mechanisms and epidemiological evidence
+Year: 2003, Citations: 198
+DOI: https://doi.org/10.1038/sj.ejcn.1601522
+Authors: T. Norat; Elio Ríboli (https://orcid.org/0000-0001-6795-6080)
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
+[45] Calcium, vitamin D and cancer.
+Year: 2009, Citations: 191
+DOI: None
+Authors: Meinrad Peterlik; William B. Grant (https://orcid.org/0000-0002-1439-3285); Heide S. Cross
+
+Abstract (1831 chars):
+A low vitamin D status and inadequate calcium intake are important risk factors for various types of cancer. Ecological studies using solar UV-B exposure as an index of vitamin D3 photoproduction in the skin found a highly significant inverse association between UV-B and mortality in fifteen types of cancer. Of these, colon, rectal, breast, gastric, endometrial, renal and ovarian cancer exhibit a significant inverse relationship between incidence and oral intake of calcium. In addition, lung and endometrial cancer as well as multiple myeloma are considered calcium and vitamin D sensitive. Studies on tissue-specific expression of the CYP27B1-encoded 25-hdroxyvitamin D-1alpha-hydroxylase and of the extracellular calcium-sensing receptor (CaR) have led to an understanding how locally produced 1,25-dihydroxyvitamin D3 (1,25(OH)2D3) and extracellular Ca2+ act jointly as key regulators of cellular proliferation, differentiation and function. Thus, impairment of antimitogenic, proapoptotic and prodifferentiating signaling from the 1,25(OH)2D3-activated vitamin D receptor (VDR) and from the CaR in vitamin D and calcium insufficiency has been implicated in the pathogenesis of the aforementioned types of cancer. 1,25(OH)2D3 and calcium interact in modulating cell growth in different ways: (i) Signaling pathways from the VDR and the CaR converge on the same downstream elements, e.g. of the canonical Wnt pathway; (ii) high extracellular calcium modulates extrarenal vitamin D metabolism in favor of higher local steady-state concentrations of 1,25(OH)2D3; (iii) 1,25(OH)2D3 may up-regulate expression of the CaR and thus augment CaR-mediated antiproliferative responses to high extracellular Ca2+. This can explain why combined supplementation is required for optimal chemoprevention of cancer by calcium and vitamin D.
+
+--------------------------------------------------------------------------------
+
+[46] Calcium, Vitamin D, Dairy Foods, and the Occurrence of Colorectal Adenomas among Men and Women in Two Prospective Studies
+Year: 1994, Citations: 190
+DOI: https://doi.org/10.1093/oxfordjournals.aje.a116931
+Authors: Ellen Kampman (https://orcid.org/0000-0002-8606-7075); Edward L. Giovannucci; Pieter van’t Veer; E B Rimm; Meir J. Stampfer; Graham A. Colditz (https://orcid.org/0000-0002-7307-0291); Frans J. Kok (ht...
+
+Abstract (2676 chars):
+Journal Article Calcium, Vitamin D, Dairy Foods, and the Occurrence of Colorectal Adenomas among Men and Women in Two Prospective Studies Get access Ellen Kampman, Ellen Kampman 1Department of Epidemolology, Harvard School of Public HealthBoston, MA.3Department of Human Nutrition, TNO Nutrition and Food ResearchZeist, Netherlands Search for other works by this author on: Oxford Academic PubMed Google Scholar Edward Giovannucci, Edward Giovannucci 2Channing Laboratory, Department of Medicine, Brigham and Women's Hospital, and Harvard Medical SchoolBoston, MA. Reprint requess to Dr. Edward Glovannucci, Department of Nutrition, Harvard School of Public Health, 665 Huntington Avenue, Boston, MA 02115 Search for other works by this author on: Oxford Academic PubMed Google Scholar Pieter van't Veer, Pieter van't Veer 3Department of Human Nutrition, TNO Nutrition and Food ResearchZeist, Netherlands Search for other works by this author on: Oxford Academic PubMed Google Scholar Enc Rimm, Enc Rimm 4Department of Epidemiology, Harvard School of Public HealthBoston, MA. Search for other works by this author on: Oxford Academic PubMed Google Scholar Meir J. Stampfer, Meir J. Stampfer 2Channing Laboratory, Department of Medicine, Brigham and Women's Hospital, and Harvard Medical SchoolBoston, MA.4Department of Epidemiology, Harvard School of Public HealthBoston, MA. Search for other works by this author on: Oxford Academic PubMed Google Scholar Graham A. Colditz, Graham A. Colditz 2Channing Laboratory, Department of Medicine, Brigham and Women's Hospital, and Harvard Medical SchoolBoston, MA.4Department of Epidemiology, Harvard School of Public HealthBoston, MA. Search for other works by this author on: Oxford Academic PubMed Google Scholar Frans J. Kok, Frans J. Kok 3Department of Human Nutrition, TNO Nutrition and Food ResearchZeist, Netherlands6Department of Epidemiology and Public Health, Agricultural UniversityWageningen, Netherlands Search for other works by this author on: Oxford Academic PubMed Google Scholar Walter C. Willett Walter C. Willett 2Channing Laboratory, Department of Medicine, Brigham and Women's Hospital, and Harvard Medical SchoolBoston, MA.4Department of Epidemiology, Harvard School of Public HealthBoston, MA.5Department of Nutrition, Harvard School of Public HealthBoston, MA. Search for other works by this author on: Oxford Academic PubMed Google Scholar American Journal of Epidemiology, Volume 139, Issue 1, 1 January 1994, Pages 16–29, https://doi.org/10.1093/oxfordjournals.aje.a116931 Published: 01 January 1994 Article history Received: 02 October 1992 Revision received: 16 September 1993 Published: 01 January 1994
+
+--------------------------------------------------------------------------------
+
+[47] Relationship between vitamin and calcium supplement use and colon cancer.
+Year: 1997, Citations: 177
+DOI: None
+Authors: Emily White (https://orcid.org/0000-0002-8935-6227); Jackilen Shannon; Ruth E. Patterson (https://orcid.org/0000-0002-5795-2331)
+
+Abstract (1715 chars):
+The relationship between vitamin supplement use and colon cancer was assessed in a population-based case-control study among men and women aged 30-62 years. Cases were 251 men and 193 women diagnosed with colon cancer in 1985-1989 in three counties in the Seattle metropolitan area who were identified from the Surveillance, Epidemiology, and End Results cancer registry. Controls were 233 men and 194 women identified by random digit dialing. Supplement use was assessed by questions on frequency, duration, and dose per day (for individual supplements) or type (for multivitamins) during the 10-year period ending 2 years before diagnosis. All results were adjusted for age and sex and were not confounded by other measured behaviors. The average daily intake of supplemental vitamins A, C, E, folic acid, calcium, and multivitamins during the reference period were each associated with reduced risk of colon cancer (all P for trend < 0.03). The strongest associations were for use of vitamin E (odds ratio, 0.43; 95% confidence interval, 0.26-0.71 for > or = 200 IU/day versus none) and multivitamins (odds ratio, 0.49; 95% confidence interval, 0.35-0.69 for daily use versus no use; both P for trend < 0.001). These two associations were also significant using a stricter test of trend limited to supplement users, which reduces the effect of colinearity among these exposures. Because almost all vitamin D supplementation comes from multivitamin pills, the association of vitamin D use with colon cancer could not be distinguished from that of multivitamin use. Clinical trials or cohort studies with long-term assessment would be needed before public health recommendations could be made about supplement use.
+
+--------------------------------------------------------------------------------
+
+[48] Vitamin D, calcium, and vitamin D receptor polymorphism in colorectal adenomas.
+Year: 2001, Citations: 176
+DOI: None
+Authors: Ulrike Peters (https://orcid.org/0000-0001-5666-9318); Katherine A. McGlynn (https://orcid.org/0000-0003-2329-9933); Nilanjan Chatterjee (https://orcid.org/0000-0002-9060-008X); Elaine W. Gunter (http...
+
+Abstract (1719 chars):
+Experimental studies suggest that vitamin D and calcium protect against cancer by reducing proliferation and inducing differentiation. The effects of vitamin D and calcium may be mediated by the vitamin D receptor (VDR), which is encoded by the VDR gene. The present study investigated whether calcium intake and serum vitamin D, as an integrated measure of intake and endogenous production, were associated with risk of colorectal adenoma, known precursors of invasive colorectal cancer. In addition, the interrelation among vitamin D, calcium, and FokI polymorphism of the VDR gene was investigated. Persons (239) with histologically confirmed colorectal adenomas and 228 control individuals without colorectal adenomas confirmed by sigmoidoscopy were enrolled in this case control study conducted at the National Naval Medical Center, Bethesda, MD. We observed an inverse association of serum 25-OH vitamin D [25-(OH)D] with colorectal adenoma. With each 10 ng/ml increase of serum 25-(OH)D, the risk of colorectal adenoma decreased by 26% (odds ratio 0.74, 95% confidence interval 0.60-0.92). The results provided limited evidence for a weak association between calcium intake and colorectal adenoma (odds ratio 0.97, 95% confidence interval 0.93-1.01 per each 100-mg calcium intake). However, the inverse association of serum 25-(OH)D with colorectal adenoma is suggested to be stronger in subjects with calcium intake above the median (P for multiplicative interaction 0.13). The VDR FokI polymorphism was not significantly associated with colorectal adenoma and did not modify the effect of vitamin D or calcium. In conclusion, the study results suggested a protective effect for vitamin D on colorectal adenoma.
+
+--------------------------------------------------------------------------------
+
+[49] 1,25-Dihydroxyvitamin D3 receptor as a marker of human colon carcinoma cell line differentiation and growth inhibition.
+Year: 1993, Citations: 172
+DOI: None
+Authors: Mohsen Shabahang; R. Buras (https://orcid.org/0000-0002-4217-4522); Fatemeh Davoodi; Lisa M. Schumaker (https://orcid.org/0000-0002-8454-9660); Russell J. Nauta; Stephen R.T. Evans (https://orcid.org/...
+
+Abstract (1425 chars):
+The antiproliferative action of 1,25-dihydroxyvitamin D3 in osteosarcoma, breast carcinoma, and colon carcinoma cell lines has been described. In this study, the level of vitamin D receptor was analyzed in a panel of colon adenoma and adenocarcinoma cell lines and the receptor level was correlated with the response to treatment with 1,25-dihydroxyvitamin D3. Ribonuclease protection and ligand-binding assays quantitated the level of vitamin D receptor mRNA expression and the level of functional receptors, respectively. The more well-differentiated cell lines, such as VACO 330, showed higher levels of vitamin D receptor than less-differentiated cell lines, such as SW620. Proliferation assay, clonogenic assay, and growth curve study in HT29 and SW620 cell lines assessed the antiproliferative effect of 1,25-dihydroxyvitamin D3 at concentrations ranging from 10(-11) to 10(-6) M. HT29 showed significant (P < 0.05) growth inhibition at 10(-9) to 10(-6) M concentrations, but growth of SW620 remained unchanged. The amount of vitamin D receptor in 12 malignant colonic tumors was compared with that of adjacent normal tissue, and in 9 cases, the tumor expressed a lower vitamin D receptor level. Our results suggest that the level of vitamin D receptor correlates with the degree of differentiation in human colon cancer cell lines and may serve as a useful biological marker in predicting clinical outcome in patients.
+
+--------------------------------------------------------------------------------
+
+[50] DICKKOPF-4 is induced by TCF/β-catenin and upregulated in human colon cancer, promotes tumour cell invasion and angiogenesis and is repressed by 1α,25-dihydroxyvitamin D3
+Year: 2008, Citations: 170
+DOI: https://doi.org/10.1038/onc.2008.88
+Authors: Natalia Pendás-Franco; J.M. Jurado (https://orcid.org/0000-0003-3083-3751); Cristina Peña (https://orcid.org/0000-0003-4406-8640); Noelia Valle; Héctor G. Pálmer (https://orcid.org/0000-0002-9823-5638...
+
+[No abstract available]
+
+--------------------------------------------------------------------------------
+
